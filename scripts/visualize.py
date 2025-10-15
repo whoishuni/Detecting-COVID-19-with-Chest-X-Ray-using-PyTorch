@@ -10,7 +10,7 @@ def plot_training_curves(history):
     """
     Plots the training and validation loss and accuracy curves for both tasks.
     """
-    plt.style.use('seaborn-whitegrid')
+    plt.style.use('seaborn-v0_8-whitegrid')
     fig, axes = plt.subplots(2, 2, figsize=(15, 10))
 
     # Total Loss
@@ -53,7 +53,7 @@ def plot_confusion_matrix(y_true, y_pred, classes):
     Plots a confusion matrix.
     """
     cm = confusion_matrix(y_true, y_pred)
-    plt.style.use('seaborn-whitegrid')
+    plt.style.use('seaborn-v0_8-whitegrid')
     plt.figure(figsize=(10, 8))
     sns.heatmap(cm, annot=True, fmt='d', cmap='Blues',
                 xticklabels=classes, yticklabels=classes,
@@ -72,7 +72,7 @@ def plot_classification_report(y_true, y_pred, classes):
     """
     report = classification_report(y_true, y_pred, target_names=classes, output_dict=True)
     df = pd.DataFrame(report).transpose()
-    plt.style.use('seaborn-whitegrid')
+    plt.style.use('seaborn-v0_8-whitegrid')
     plt.figure(figsize=(12, 8))
     sns.heatmap(df.iloc[:-1, :].T, annot=True, cmap='Blues', fmt=".2f",
                 annot_kws={"size": 12})
