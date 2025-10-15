@@ -1,0 +1,11 @@
+# PyTorch model files
+*.pth
+
+# Python cache
+__pycache__/
+
+Audio Files/
+
+results/
+
+COVID-19_Radiography_Dataset/
