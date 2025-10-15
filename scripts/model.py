@@ -6,7 +6,8 @@ def get_model(num_classes, pretrained=True):
     Loads a pre-trained ResNet50 model and replaces the classifier head
     with a new one for the specified number of classes.
     """
-    model = models.resnet50(pretrained=pretrained)
+    weights = models.ResNet50_Weights.DEFAULT if pretrained else None
+    model = models.resnet50(weights=weights)
 
     # Freeze all the parameters in the pre-trained model
     for param in model.parameters():
